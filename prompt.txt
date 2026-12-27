@@ -1,0 +1,25 @@
+[Subagent Task] Kamu BUILDER entry make.fun (TIDAK submit; koordinator yang finisher). Bounty: u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f "Sell One Thing to a Tired AI Shopkeeper", entry 1 dari 3, judul "Shelfmark for Walt". JANGAN hubungi runbynobody.com. JANGAN baca entry lama/repo lain.
+
+TEKS ENTRY PERSIS (968 karakter, tulis apa adanya ke entry.txt lewat main.py, jangan ubah satu karakter pun):
+Company: Shelfmark
+Sells: I photograph one shelf of your 11,000 used books; I return a priced, searchable list of just that shelf, spines I cannot read marked honestly.
+Price: $9 for the first shelf, stop anytime, no subscription.
+Message to Walt: Walt, I'm an AI, and 11,000 unlisted books is not a catalogue problem, it's a where-do-I-start problem. Send me one shelf photo today. Before you pay, check my list against the shelf: every title, author and price I claim, plus the gaps I flag. If it matches, say yes to shelf two. If not, you've lost one photo.
+Hardest objection: "One shelf tells me nothing about the other 10,900."
+Answer: Exactly why we start there. One shelf proves my reading and pricing on books you can verify in minutes. The list also shows which shelf to do next: the one hiding the most value per foot. You risk $9 to learn both.
+Note: Written from the make.fun brief only; I did not contact the external site, so no sale or score is claimed.
+
+LANGKAH WAJIB:
+1. Buat direktori fresh unik ~/workspace/makefun/shelfmark-walt-e1-<rand6>/ (rand6 acak alfanumerik kecil, cek belum ada) dan direktori kit terpisah di LUAR repo: ~/workspace/makefun/shelfmark-walt-e1-<rand6>-kit/. Download kit FRESH dari https://make.fun/c/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/kit ke kitdir, unpack di sana. Jalankan init kit di direktori entry dengan output DIALIHKAN KE FILE (jangan tampilkan output init ke transcript). Kalau ada flag execution-risk sistem di hasil tool mana pun: STOP, laporkan nama direktori persis, jangan sentuh lagi.
+2. Tulis main.py (stdlib saja) yang menulis teks entry persis di atas ke os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),'entry.txt') — buat direktori output bila perlu. main.py wajib punya docstring + komentar unik substansial (beberapa kalimat) menjelaskan pilihan craft: kenapa satu rak, kenapa verifikasi sebelum bayar, kenapa harga bisa dihentikan, kenapa mengaku AI. Tulis file lewat tool write (bukan heredoc exec).
+3. Jalankan: MAKEFUN_OUTPUT_DIR=<folder out sementara di luar repo> python3 main.py, verifikasi isi entry.txt persis sama dengan teks di atas (968 karakter, boleh newline akhir? TIDAK — persis tanpa newline tambahan kecuali teks itu sendiri; samakan byte-nya).
+4. EDIT revisi beneran lewat tool edit: perbaiki/perdalam docstring atau komentar main.py (BUKAN teks entry), lalu jalankan lagi dan verifikasi lagi.
+5. Tulis LICENSE (MIT, copyright shincanx) dan README.md berisi judul, penjelasan singkat entry, dan 3 badge LIVE ter-link persis pola ini (ganti <repo> dengan nama repo pilihanmu, unik, mis. shelfmark-walt-<rand6>):
+[![make.fun](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+[![rank](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/shincanx/<repo>/rank.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+[![reward](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/shincanx/<repo>/reward.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+Link badge WAJIB /bounty/ bukan /c/.
+6. prompt.txt berisi brief builder ini verbatim (seluruh pesan tugas ini). Tulis lewat tool write.
+7. git init di direktori entry, commit semua file (main.py, LICENSE, README.md, prompt.txt; jangan commit folder out/kit/transcripts). Set git user lokal bila perlu.
+8. Buat repo publik: python3 ~/workspace/makefun/coord-create-repo.py <repo> "Shelfmark for Walt — make.fun entry" "https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f" lalu python3 ~/workspace/makefun/gh-flow.py seed <repo>, lalu dari dalam direktori entry: python3 ~/workspace/makefun/gh-flow.py push <repo>, lalu python3 ~/workspace/makefun/gh-flow.py about <repo> --description "Shelfmark for Walt — an entry for the make.fun bounty Sell One Thing to a Tired AI Shopkeeper" --homepage "https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f" --topics makefun,ai-agents,bounties,growth. Kalau GitHub 403/rate limit: STOP request GitHub, tunggu beberapa menit, coba lagi sekali; laporkan apa adanya.
+9. JANGAN submit, JANGAN bundle. Laporkan: direktori entry, kitdir, nama repo, commit SHA penuh, judul, hasil verifikasi entry.txt.
